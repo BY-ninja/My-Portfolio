@@ -82,7 +82,6 @@ export default function Contact() {
                   <div className="ml-4">
                     <h4 className="font-semibold text-gray-900 mb-1">Location</h4>
                     <p className="text-gray-700">
-                      Lalita Nagar, Kolar<br />
                       Bhopal, Madhya Pradesh
                     </p>
                   </div>
